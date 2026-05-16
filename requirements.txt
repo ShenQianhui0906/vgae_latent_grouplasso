@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+scanpy
+anndata
+matplotlib
+torch
+torch-geometric
+leidenalg
+igraph
+gseapy

@@ -1,0 +1,25 @@
+# macOS / editor
+.DS_Store
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Large data artifacts
+*.h5ad
+*.mtx.gz
+*.tsv.gz
+*.html
+
+# Generated outputs
+results/
+t_sne_plots/JTYP/
+t_sne_plots/JTYP_random/
